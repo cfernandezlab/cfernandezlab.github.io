@@ -15,6 +15,7 @@
     <head data-brackets-id='6070'>
 
         <meta data-brackets-id='6071' http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta data-brackets-id='6072' name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
         <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 	<link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">   
@@ -32,10 +33,38 @@
                     font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
                     font-size: 14px;
                 }
-                heading {
+                body {
+                    margin: 0;
+                    color: #111;
+                    background: #fff;
+                }
+                table {
+                    box-sizing: border-box;
+                }
+                .page {
+                    width: 900px;
+                    max-width: 100%;
+                }
+                .site-title {
+                    margin: 0 0 16px;
+                    font-size: 36px;
+                    font-weight: 400;
+                    text-align: center;
+                }
+                .section-title {
+                    margin: 0;
+                    font-size: 24px;
+                    font-weight: 400;
+                }
+                .paper-title {
                     font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
                     font-size: 15px;
-                    font-weight: 700
+                    font-weight: 700;
+                }
+                .paper-summary {
+                    display: inline-block;
+                    margin: 4px 0;
+                    color: #444;
                 }
                 strong {
                     font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
@@ -60,6 +89,14 @@
                     width: 160px;
                     border-style: none;
                     }
+                .publication-image {
+                    width: 90%;
+                    height: 220px;
+                    object-fit: contain;
+                    display: block;
+                    margin: 0 auto;
+                    border-style: none;
+                    }
                 .circular {
 	             width: 230px;
 	             height: 230px;
@@ -73,16 +110,60 @@
 	            opacity: 0;
 	            filter: alpha(opacity=0);
 	            }
+                .footer-note {
+                    font-size: 12px;
+                }
+                @media (max-width: 700px) {
+                    .page {
+                        width: 100%;
+                    }
+                    .site-title {
+                        font-size: 30px;
+                    }
+                    #intro,
+                    #intro tbody,
+                    #intro tr,
+                    #workworkwork,
+                    #workworkwork tbody {
+                        display: block;
+                        width: 100%;
+                    }
+                    #intro td {
+                        display: block;
+                        width: 100% !important;
+                        box-sizing: border-box;
+                    }
+                    #intro .profile-photo {
+                        display: flex;
+                        justify-content: center;
+                    }
+                    .circular {
+                        width: 180px;
+                        height: 180px;
+                    }
+                    #workworkwork .paper {
+                        display: block;
+                        width: 100%;
+                        margin-bottom: 18px;
+                    }
+                    #workworkwork .paper td {
+                        display: block;
+                        width: 100% !important;
+                        box-sizing: border-box;
+                    }
+                    .publication-image {
+                        width: 100%;
+                        max-width: 320px;
+                        height: 190px;
+                        margin-bottom: 4px;
+                    }
+                }
               </style>
-              <link data-brackets-id='6074' href='http://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
               <title data-brackets-id='6075'>Clara Fernández Labrador</title>
               <meta data-brackets-id='6076' http-equiv="Content-Type" content="text/html; charset=us-ascii">
 
 
             <script data-brackets-id='6077' async="" src="./js/analytics.js"></script><script data-brackets-id='6078' type="text/javascript" src="./js/hidebib.js"></script>
-            <title data-brackets-id='6079'>
-                Clara Fernández Labrador
-            </title>
             <meta data-brackets-id='6080' name="Clara Fernández's Unizar Homepage" http-equiv="Content-Type" content="Clara Fernández's Unizar Homepage">
 
             <script data-brackets-id='6081' type="text/javascript" src="./js/scramble.js"></script>
@@ -91,12 +172,12 @@
     </head>
 
     <body data-brackets-id='6083'>
-        <table data-brackets-id='6084' width="900" border="0" align="center" cellspacing="0" cellpadding="10"> <!-- comments -->
+        <table data-brackets-id='6084' class="page" border="0" align="center" cellspacing="0" cellpadding="10"> <!-- comments -->
         <tbody data-brackets-id='6085'><tr data-brackets-id='6086'><td data-brackets-id='6087'>
               <table data-brackets-id='6088' id="intro" width="100%" align="center" border="0" cellpadding="10">
             <tr data-brackets-id='6089'>
               <td data-brackets-id='6090' width="67%" valign="middle">
-		            <p data-brackets-id='6091' align="center"><font data-brackets-id='6092' size="6,5">Clara Fernández Labrador</font></p>
+		            <h1 data-brackets-id='6091' class="site-title">Clara Fernández Labrador</h1>
 		            <p data-brackets-id='6093' align="justify">
 			I am a Research Scientist at  <a data-brackets-id='6094' target="_blank" href="https://studios.disneyresearch.com/">DisneyResearch|Studios</a> in Zürich, Switzerland. Previously, I pursued a joint PhD in Computer Vision at the <a data-brackets-id='6095' onclick="window.open(this.href); return false;" href="http://robots.unizar.es/" onkeypress="window.open(this.href); return false;">University of Zaragoza</a> and the <a data-brackets-id='6098' onclick="window.open(this.href); return false;" href="https://imvia.u-bourgogne.fr/en/home-page" onkeypress="window.open(this.href); return false;">University Bourgogne</a>. I also spent 7 wonderful months at <a data-brackets-id='6095' onclick="window.open(this.href); return false;" title="http://www.vision.ee.ethz.ch/en/" href="http://www.vision.ee.ethz.ch/en/" onkeypress="window.open(this.href); return false;">CVL</a>, <a data-brackets-id='6095' onclick="window.open(this.href); return false;" title="https://www.ethz.ch/de.html" href="https://www.ethz.ch/de.html" onkeypress="window.open(this.href); return false;">ETH Zürich</a>. Before joining Disney, I was a postdoctoral researcher at <a data-brackets-id='6094' target="_blank" href="https://mtc.ethz.ch/">MTC</a>, <a data-brackets-id='6094' target="_blank" href="https://www.ethz.ch/de.html">ETH Zürich</a>.  
 	                <br><br>
@@ -126,9 +207,9 @@
                 <!--</ul>-->
               </p>          
               </td>
-              <td data-brackets-id='6109' width="20%">
+              <td data-brackets-id='6109' class="profile-photo" width="20%">
                 <br data-brackets-id='6110'><br data-brackets-id='6111'>
-  		          <div data-brackets-id='6112' class="circular"><img data-brackets-id='6113' width="100%" src="imgs/Clara_headshot.png" alt="C F"></div>
+		          <div data-brackets-id='6112' class="circular"><img data-brackets-id='6113' width="100%" src="imgs/Clara_headshot.png" alt="Portrait of Clara Fernández Labrador"></div>
 	           </td>
             </tr> 
           </table>
@@ -136,174 +217,201 @@
                    
             <!--<PUBLICATIONS> -->  
             
-          <table id="heading" width="900%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <table id="heading" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
             <tr>
               <td>
-                <font size="5">Research</font>
+                <h2 class="section-title">Research</h2>
               </td>
             </tr>
           </table>
 
       	  <table id="workworkwork" width="100%" align="center" border="0" cellpadding="10">
 
-	<!-- ---------------------------------- Paper 9 --------------------------------------- -->
-	     <tr id="piggyback">
+	<!-- ---------------------------------- Paper 10 --------------------------------------- -->
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="" width="90%" style="border-style: none"> 
+                <img class="publication-image" src="./imgs/animatable-stylized-characters.jpg" alt="Animatable stylized character with appearance layers">
               </td>
               <td width="67%" valign="center">
                 <p>
-                  <heading data-brackets-id='6135'> RAST: A Reference-Audio Synchronization Tool for Dubbed Content </heading><br data-brackets-id='6136'>
-                  David Meyer, Eitan Abecassis, <a data-brackets-id='6138'><b>Clara Fernandez-Labrador</b></a> Christopher Schroers<br> 
-		  CVPR 2024 <br>
-                  <!--<br></p>-->
-		  <a target="_blank" href="https://www.isca-archive.org/interspeech_2024/meyer24b_interspeech.pdf">paper</a><br>	
+                  <span class="paper-title">Designing Animatable Stylized Characters with Multi-Layer 3D Gaussians</span><br>
+                  Wenqing Wang, <b>Clara Fernández Labrador</b>, Yang Zhang, <a target="_blank" href="https://adjelouah.github.io/">Abdelaziz Djelouah</a><br>
+		  SIGGRAPH Asia 2026 <br>
+		  <span class="paper-summary">Introduces a mesh-anchored, multi-layer 3D Gaussian representation that turns reference images into rigged, editable characters with controllable appearance layers.</span><br>
+		  <a target="_blank" href="https://studios.disneyresearch.com/2026/11/16/designing-animatable-stylized-characters-with-multi-layer-3d-gaussians/">project page</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://studios.disneyresearch.com/app/uploads/2026/11/Designing-Animatable-Stylized-Characters-with-Multi-Layer-3D-Gaussians-Paper.pdf">paper</a><br>
                 </p>
               </td>
             </tr>
-		  
-		  <!-- ---------------------------------- Paper 8 --------------------------------------- -->
-	     <tr id="piggyback">
+
+	<!-- ---------------------------------- Paper 9 --------------------------------------- -->
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/avsync.png" width="90%" style="border-style: none"> 
+                <img class="publication-image" src="./imgs/bezier-spline-line-art.jpg" alt="Bézier spline line art example">
               </td>
               <td width="67%" valign="center">
                 <p>
-                  <heading data-brackets-id='6135'> DiVAS: Video and Audio Synchronization with Dynamic Frame Rates </heading><br data-brackets-id='6136'>
-                  <a data-brackets-id='6138'><b>Clara Fernandez-Labrador</b></a>, Mertcan Akçay, Eitan Abecassis, Joan Massich, Christopher Schroers<br> 
+                  <span class="paper-title">2D Gaussian Splatting for Bézier Spline Line Art Vectorization</span><br>
+                  Tianhao Chen, <b>Clara Fernández Labrador</b>, Marteinn Oskarsson, Chuck Tappan, Olga Sorkine-Hornung, Markus Gross, Christopher Schroers, <a target="_blank" href="https://adjelouah.github.io/">Abdelaziz Djelouah</a><br>
+		  SIGGRAPH 2026 <br>
+		  <span class="paper-summary">Introduces topology-aware stroke initialization and a differentiable 2D Gaussian renderer to recover editable Bézier geometry and brush texture from raster line art.</span><br>
+		  <a target="_blank" href="https://igl.ethz.ch/projects/2DGS-vectorization/">project page</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://igl.ethz.ch/projects/2DGS-vectorization/Paper.pdf">paper</a><br>
+                </p>
+              </td>
+            </tr>
+
+		  <!-- ---------------------------------- Paper 8 --------------------------------------- -->
+	     <tr class="paper">
+              <td width="33%" valign="top">
+                <img class="publication-image" src="./imgs/avsync.png" alt="DiVAS video and audio synchronization overview">
+              </td>
+              <td width="67%" valign="center">
+                <p>
+                  <span class="paper-title">DiVAS: Video and Audio Synchronization with Dynamic Frame Rates</span><br>
+                  <b>Clara Fernández Labrador</b>, Mertcan Akçay, Eitan Abecassis, Joan Massich, Christopher Schroers<br>
 		  CVPR 2024 <br>
+		  <span class="paper-summary">Introduces a timestamp-aware Transformer that identifies speakers and accurately detects audio-visual misalignment across challenging production conditions.</span><br>
                   <!--<br></p>-->
-		  <a target="_blank" href="https://studios.disneyresearch.com/2024/06/17/divas-video-and-audio-synchronization-with-dynamic-frame-rates/">Project Page</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://studios.disneyresearch.com/2024/06/17/divas-video-and-audio-synchronization-with-dynamic-frame-rates/">project page</a> &nbsp;&#183;&nbsp;
 		  <a target="_blank" href="https://openaccess.thecvf.com/content/CVPR2024/papers/Fernandez-Labrador_DiVAS_Video_and_Audio_Synchronization_with_Dynamic_Frame_Rates_CVPR_2024_paper.pdf">paper</a><br>	
                 </p>
               </td>
             </tr>
 	
          <!-- ---------------------------------- Paper 7 --------------------------------------- -->
-	     <tr id="piggyback">
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/coarf.png" width="90%" style="border-style: none"> 
+                <img class="publication-image" src="./imgs/coarf.png" alt="CoARF controllable 3D artistic style transfer results">
               </td>
               <td width="67%" valign="center">
                 <p> 
-                  <heading data-brackets-id='6135'> CoARF: Controllable 3D Artistic Style Transfer for Radiance Fields </heading><br data-brackets-id='6136'>
-                  <a target="_blank" href="https://dehezhang2.github.io/">Deheng Zhang</a>, <a data-brackets-id='6138'><b>Clara Fernandez-Labrador</b></a>, Christopher Schroers<br> 
+                  <span class="paper-title">CoARF: Controllable 3D Artistic Style Transfer for Radiance Fields</span><br>
+                  <a target="_blank" href="https://dehezhang2.github.io/">Deheng Zhang</a>, <b>Clara Fernández Labrador</b>, Christopher Schroers<br>
 		  3DV 2024 <br>
+		  <span class="paper-summary">Introduces mask-guided and semantic-aware controls for applying different artistic styles to selected objects and regions of a radiance field.</span><br>
                   <!--<br></p>-->
-		  <a target="_blank" href="https://studios.disneyresearch.com/2024/3/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/">Project Page</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://studios.disneyresearch.com/2024/3/18/coarf-controllable-3d-artistic-style-transfer-for-radiance-fields/">project page</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://doi.org/10.1109/3dv62453.2024.00022">paper</a> &nbsp;&#183;&nbsp;
 		  <a target="_blank" href="https://arxiv.org/pdf/2404.14967.pdf">arXiv</a><br>	
                 </p>
               </td>
             </tr>
          
 	<!-- ---------------------------------- Paper 6 --------------------------------------- -->
-	     <tr id="piggyback">
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/zermatt_aesthetic.jpg" width="85%" style="border-style: none"> 
+                <img class="publication-image" src="./imgs/zermatt_aesthetic.jpg" alt="Aesthetic assessment of a mountain landscape photograph">
               </td>
               <td width="67%" valign="center">
                 <p>
-                  <heading data-brackets-id='6135'> Understanding Aesthetics with Language: A Photo Critique Dataset for Aesthetic Assessment </heading><br data-brackets-id='6136'>
-                  Daniel Vera Nieto, Luigi Celona, <a data-brackets-id='6138'><b>Clara Fernandez-Labrador</b></a><br> 
+                  <span class="paper-title">Understanding Aesthetics with Language: A Photo Critique Dataset for Aesthetic Assessment</span><br>
+                  Daniel Vera Nieto, Luigi Celona, <b>Clara Fernández Labrador</b><br>
 		  NeurIPS 2022 <br>
+		  <span class="paper-summary">Introduces the RPCD dataset of images and natural-language critiques, using critique sentiment as interpretable supervision for aesthetic assessment.</span><br>
                   <!--<br></p>-->
-		  <a target="_blank" href="https://mediatechnologycenter.github.io/aestheval/">Project Page</a> &nbsp;&#183;&nbsp;
-                  <a target="_blank" href="https://arxiv.org/pdf/2206.08614.pdf">arXiv</a> &nbsp;&#183;&nbsp;	
-		  <a target="_blank" href="https://github.com/mediatechnologycenter/aestheval">github</a><br> 
+                  <a target="_blank" href="https://proceedings.neurips.cc/paper_files/paper/2022/file/dcd18e50ebca0af89187c6e35dabb584-Paper-Datasets_and_Benchmarks.pdf">paper</a> &nbsp;&#183;&nbsp;
+                  <a target="_blank" href="https://arxiv.org/pdf/2206.08614.pdf">arXiv</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://github.com/mediatechnologycenter/aestheval">code</a><br>
                 </p>
               </td>
             </tr>
 		  
          
 	<!-- ---------------------------------- Paper 5 --------------------------------------- -->
-	     <tr id="piggyback">
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/kpts.png" width="100%" style="border-style: none"> 
+                <img class="publication-image" src="./imgs/kpts.png" alt="Symmetric 3D keypoints detected on objects">
               </td>
               <td width="67%" valign="center">
                 <p>
-                  <heading data-brackets-id='6135'> Unsupervised Learning of Category-Specific Symmetric 3D Keypoints from Point Sets </heading><br data-brackets-id='6136'>
-                  <a data-brackets-id='6138'><b>Clara Fernandez-Labrador</b></a>, <a target="_blank" href="https://scholar.google.com/citations?user=3BHMHU4AAAAJ&hl=en">Ajad Chhatkuli</a>, <a target="_blank" href="http://people.ee.ethz.ch/~paudeld/">Danda Pani Paudel</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>, <a target="_blank" href="https://scholar.google.com/citations?user=TwMib_QAAAAJ&hl=en">Luc Van Gool</a><br>
+                  <span class="paper-title">Unsupervised Learning of Category-Specific Symmetric 3D Keypoints from Point Sets</span><br>
+                  <b>Clara Fernández Labrador</b>, <a target="_blank" href="https://scholar.google.com/citations?user=3BHMHU4AAAAJ&hl=en">Ajad Chhatkuli</a>, <a target="_blank" href="http://people.ee.ethz.ch/~paudeld/">Danda Pani Paudel</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>, <a target="_blank" href="https://scholar.google.com/citations?user=TwMib_QAAAAJ&hl=en">Luc Van Gool</a><br>
 		  ECCV 2020 <br>
+		  <span class="paper-summary">Learns consistent, category-specific 3D keypoints from unlabelled point sets by exploiting object symmetry and cross-instance consistency.</span><br>
                   <!--<br></p>-->
                   <a target="_blank" href="https://arxiv.org/abs/2003.07619">arXiv</a> &nbsp;&#183;&nbsp;
-		  <a target="_blank" href="https://github.com/cfernandezlab/Category-Specific-Keypoints">github</a><br> 
+		  <a target="_blank" href="https://github.com/cfernandezlab/Category-Specific-Keypoints">code</a><br>
                 </p>
               </td>
             </tr>
 		  
          <!-- ---------------------------------- Paper 4 --------------------------------------- -->
-	     <tr id="piggyback">
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/wimyroom.png" width="100%" style="border-style: none"> 
+                <img class="publication-image" src="./imgs/wimyroom.png" alt="Indoor panoramic image object recognition results">
               </td>
               <td width="67%" valign="center">
                 <p>
-                  <heading data-brackets-id='6135'> What’s in my Room? Object Recognition on Indoor Panoramic Images</heading><br data-brackets-id='6136'>
-                  <a target="_blank" href="">Julia Guerrero-Viu&#42</a>, <a data-brackets-id='6138'><b>Clara Fernandez-Labrador&#42</b></a>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a><br>
+                  <span class="paper-title">What’s in my Room? Object Recognition on Indoor Panoramic Images</span><br>
+                  Julia Guerrero-Viu&#42;, <b>Clara Fernández Labrador&#42;</b>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a><br>
 		  ICRA 2020 <br>
+		  <span class="paper-summary">Extends object recognition to full-view indoor panoramas, enabling scene understanding from a single 360-degree image.</span><br>
                   <!--<br></p>-->
-		  <a target="_blank" href="https://webdiis.unizar.es/~jguerrer/room_OR/">website</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://webdiis.unizar.es/~jguerrer/room_OR/">project page</a> &nbsp;&#183;&nbsp;
                   <a target="_blank" href="https://arxiv.org/pdf/1910.06138.pdf">arXiv</a><br>	
                 </p>
               </td>
             </tr>
 		  
          <!-- ---------------------------------- Paper 3  --------------------------------------- -->
-	     <tr id="piggyback">
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/movie.gif" width="100%" style="border-style: none"> 
+                <img class="publication-image" src="./imgs/movie.gif" alt="Animated 360-degree room layout recovery">
               </td>
               <td width="67%" valign="center">
                 <p>
-                  <heading data-brackets-id='6135'> Corners for Layout: End-to-End Layout Recovery from 360 Images</heading><br data-brackets-id='6136'>
-                  <a data-brackets-id='6138'><b>Clara Fernandez-Labrador&#42</b></a>, <a target="_blank" href="http://webdiis.unizar.es/~jmfacil/">José M. Fácil&#42</a>, <a target="_blank" href="https://scholar.google.es/citations?user=FxghcvCv8fsC&hl=es">Alejandro Perez-Yus</a>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>,<a target="_blank" href="http://webdiis.unizar.es/~jcivera/">Javier Civera</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a><br>
+                  <span class="paper-title">Corners for Layout: End-to-End Layout Recovery from 360 Images</span><br>
+                  <b>Clara Fernández Labrador&#42;</b>, <a target="_blank" href="http://webdiis.unizar.es/~jmfacil/">José M. Fácil&#42;</a>, <a target="_blank" href="https://scholar.google.es/citations?user=FxghcvCv8fsC&hl=es">Alejandro Perez-Yus</a>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>, <a target="_blank" href="http://webdiis.unizar.es/~jcivera/">Javier Civera</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a><br>
 		  RA-L and ICRA 2020 <br>
 		  WiCV Workshop, CVPR 2019<br>
+		  <span class="paper-summary">Introduces an end-to-end corner representation that recovers a complete 3D room layout directly from a single 360-degree image.</span><br>
                   <!--<br></p>-->
-		  <a target="_blank" href="https://cfernandezlab.github.io/CFL/">website</a> &nbsp;&#183;&nbsp;
+		  <a target="_blank" href="https://cfernandezlab.github.io/CFL/">project page</a> &nbsp;&#183;&nbsp;
 		  <a target="_blank" href="https://ieeexplore.ieee.org/document/8961969">journal</a> &nbsp;&#183;&nbsp;
 		  <a target="_blank" href="./docs/CFL_supp.pdf">supplementary</a> &nbsp;&#183;&nbsp;
                   <a target="_blank" href="https://arxiv.org/abs/1903.08094">arXiv</a> &nbsp;&#183;&nbsp;
-                  <a target="_blank" href="https://github.com/cfernandezlab/CFL-End-to-End-Layout-Recovery-from-360-Images">github</a> &nbsp;&#183;&nbsp;
+                  <a target="_blank" href="https://github.com/cfernandezlab/CFL-End-to-End-Layout-Recovery-from-360-Images">code</a> &nbsp;&#183;&nbsp;
 		  <a target="_blank" href="./docs/">poster</a><br>	
                 </p>
               </td>
             </tr>
               
         <!-- ---------------------------------- Paper 2 --------------------------------------- -->
-	     <tr id="piggyback">
+	     <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/37_3D.png"  width="100%" style="border-style: none">
+                <img class="publication-image" src="./imgs/37_3D.png" alt="PanoRoom reconstruction from panorama to 3D model">
               </td>
               <td width="67%" valign="center">
                 <p>
-                  <heading data-brackets-id='6135'>PanoRoom: From the Sphere to the 3D Model</heading><br data-brackets-id='6136'>
-                  <a data-brackets-id='6138'><b>Clara Fernandez-Labrador</b></a>, <a target="_blank" href="http://webdiis.unizar.es/~jmfacil/">José M. Fácil</a>, <a target="_blank" href="https://scholar.google.es/citations?user=FxghcvCv8fsC&hl=es">Alejandro Perez-Yus</a>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a><br>
+                  <span class="paper-title">PanoRoom: From the Sphere to the 3D Model</span><br>
+                  <b>Clara Fernández Labrador</b>, <a target="_blank" href="http://webdiis.unizar.es/~jmfacil/">José M. Fácil</a>, <a target="_blank" href="https://scholar.google.es/citations?user=FxghcvCv8fsC&hl=es">Alejandro Perez-Yus</a>, <a target="_blank" href="http://vibot.cnrs.fr/ceacutedric-demonceaux.html">Cédric Demonceaux</a>, <a target="_blank" href="http://webdiis.unizar.es/~jguerrer/">José J. Guerrero</a><br>
                     3DRMS Workshop, ECCV 2018 <br> <!-- <font color='red'><b>(Oral)</b></font><br>-->
+	            <span class="paper-summary">Introduces a geometry-based pipeline that transforms a single indoor panorama into a structured 3D room model.</span><br>
 	            <a target="_blank" href="https://arxiv.org/pdf/1808.09879.pdf">arXiv</a> &nbsp;&#183;&nbsp;
 		    <a target="_blank" href="./docs/PanoRoom_POSTER_ECCV_AUR.pdf">poster</a><br>                  
                 </p>
               </td>
             </tr>      
 	<!-- ---------------------------------- Paper 1 --------------------------------------- -->
-            <tr id="piggyback">
+            <tr class="paper">
               <td width="33%" valign="top">
-                <img src="./imgs/introPaper.PNG"  width="100%" style="border-style: none">
+                <img class="publication-image" src="./imgs/introPaper.PNG" alt="Panoramic room layout recovered with geometry and deep learning">
               </td>
               <td width="67%" valign="center">
                 <p>
                   <!--<a data-brackets-id='6134' href="https://arxiv.org/pdf/1806.08294.pdf" onclick="window.open(this.href); return false;"  onkeypress="window.open(this.href); return false;" id="RA-L17">-->
-                  <heading data-brackets-id='6135'> Layouts from Panoramic Images with Geometry and Deep Learning</heading><br data-brackets-id='6136'>
-                  <a data-brackets-id='6138'><b>Clara Fernandez-Labrador</b></a>, <a target="_blank" href="https://scholar.google.es/citations?user=FxghcvCv8fsC&hl=es" onclick="window.open(this.href); return false;"  onkeypress="window.open(this.href); return false;"> Alejandro Perez-Yus </a>, <a data-brackets-id='6139' href="http://webdiis.unizar.es/~glopez/" onclick="window.open(this.href); return false;"  onkeypress="window.open(this.href); return false;"> Gonzalo Lopez-Nicolas </a>, <a data-brackets-id='6140' href="http://webdiis.unizar.es/~jguerrer/" onclick="window.open(this.href); return false;"  onkeypress="window.open(this.href); return false;"> Jose J. Guerrero </a> <br>
+                  <span class="paper-title">Layouts from Panoramic Images with Geometry and Deep Learning</span><br>
+                  <b>Clara Fernández Labrador</b>, <a target="_blank" href="https://scholar.google.es/citations?user=FxghcvCv8fsC&hl=es">Alejandro Perez-Yus</a>, <a href="http://webdiis.unizar.es/~glopez/">Gonzalo Lopez-Nicolas</a>, <a href="http://webdiis.unizar.es/~jguerrer/">Jose J. Guerrero</a><br>
                   RA-L and IROS 2018 <br> <!-- <font color='red'><b>(Oral)</b></font><br>-->
                   WiCV Workshop, ECCV 2018<br>
+                  <span class="paper-summary">Combines geometric cues with deep learning to estimate indoor layout boundaries directly on panoramic images.</span><br>
                   <!--<br></p>-->
                   <a target="_blank" href="https://ieeexplore.ieee.org/document/8395352/">journal</a> &nbsp;&#183;&nbsp;
                   <a target="_blank" href="https://arxiv.org/pdf/1806.08294.pdf">arXiv</a> &nbsp;&#183;&nbsp;
                   <a target="_blank" href="https://www.youtube.com/watch?v=zlnPboV65Ho&t=10s">video</a> &nbsp;&#183;&nbsp; 
                   <a target="_blank" href="./docs/lAYOUT_POSTER_ECCV_AUR.pdf">poster</a> &nbsp;&#183;&nbsp; 
-                  <a target="_blank" href="https://github.com/cfernandezlab/Lines-and-Vanishing-Points-directly-on-Panoramas">github</a><br>                  
+                  <a target="_blank" href="https://github.com/cfernandezlab/Lines-and-Vanishing-Points-directly-on-Panoramas">code</a><br>
                 </p>
               </td>
             </tr>
@@ -349,14 +457,14 @@
            <table id="other_stuff" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
             <tr>
               <td>
-                <font size="5">Other Activities</font>
+                <h2 class="section-title">Other Activities</h2>
               </td>
             </tr>
             <tr>
               <td width="100%" valign="top">
                 <ol>
 		  <li> 
-                    <a target="_blank" href="https://github.com/cfernandezlab/360-Scene-Understanding">My github repo about 360 Scene Understanding!</a>  
+                    <a target="_blank" href="https://github.com/cfernandezlab/360-Scene-Understanding">My GitHub repository about 360 Scene Understanding</a>
                   </li>
 		  <li> 
                     <a target="_blank" href="http://iplab.dmi.unict.it/icvss2018/">I was in the International Computer Vision Summer School! ICVSS 2018 </a>  
@@ -398,9 +506,9 @@
           </table>-->  
 
         <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-            <tbody><tr><td><br><p align="right"><font size="2">
+            <tbody><tr><td><br><p class="footer-note" align="right">
             Inspiration: <a href="http://www.cs.berkeley.edu/~barron/">barron</a>
-            </font></p></td></tr>
+            </p></td></tr>
         </tbody></table>
                                             
         </td>
